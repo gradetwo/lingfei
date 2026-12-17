@@ -1,0 +1,19 @@
+Lingfei Qingkai (灵飞清楷) V6.0 — Licensing Notice
+
+1. CJK Glyphs — Arphic Public License (1999)
+   The CJK character skeletons are derived from Make Me a Hanzi (derived from Arphic
+   Technology's UKai / UMing fonts released under the Arphic Public License 1999).
+   All CJK glyphs and calligraphic derivatives in Lingfei Qingkai are distributed
+   under the Arphic Public License (1999):
+   https://www.gnu.org/licenses/license-list.html#Arphic
+
+2. Latin & Numerals — Bitstream Vera / DejaVu License (Permissive / Public Domain)
+   Basic Latin letters, digits, and Latin punctuation are optically scaled and
+   harmonized from DejaVu Serif (Bitstream Vera Fonts Copyright © 2003 Bitstream, Inc.;
+   DejaVu changes placed in the public domain).
+
+3. Website & Build Scripts — MIT License
+   The showcase website (lingfei.wangda.today) and Python font-sculpting scripts in
+   this repository (github.com/gradetwo/lingfei) are released under the MIT License.
+
+No SIL OFL 1.1 font data is mixed into any font binary.

@@ -1,0 +1,44 @@
+/* Lingfei Qingkai (灵飞清楷) V6.0 — Official Webfont Stylesheet */
+@font-face {
+  font-family: 'Lingfei Qingkai';
+  src: url('../fonts/woff2/LingfeiQingkai-Light.woff2') format('woff2'),
+       url('../fonts/ttf/LingfeiQingkai-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lingfei Qingkai';
+  src: url('../fonts/woff2/LingfeiQingkai-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/LingfeiQingkai-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lingfei Qingkai';
+  src: url('../fonts/woff2/LingfeiQingkai-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/LingfeiQingkai-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.lingfei {
+  font-family: 'Lingfei Qingkai', serif;
+  font-feature-settings: "calt" 1, "palt" 1;
+}
+
+.lingfei-ss01 {
+  font-family: 'Lingfei Qingkai', serif;
+  font-feature-settings: "ss01" 1, "calt" 1, "palt" 1;
+}
+
+.lingfei-vertical {
+  font-family: 'Lingfei Qingkai', serif;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-feature-settings: "vert" 1, "vpal" 1, "calt" 1;
+}
