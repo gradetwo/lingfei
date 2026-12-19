@@ -57,3 +57,5 @@ body {
 - **CJK 字形**：依 **Arphic Public License (1999)** 開源（源自 Make Me a Hanzi / 文鼎公眾授權骨架）。
 - **拉丁字母與數字**：源自 **DejaVu Serif**（Bitstream Vera / Public Domain）。
 - **構建腳本與官網源碼**：MIT License。詳見 [`LICENSE`](LICENSE)。
+
+> **协议一句话**：汉字 Arphic PL 1999，西文 DejaVu Serif（Bitstream Vera 条款）。嵌入 app 免授权，商用亦可，保留 LICENSE 与版权声明即可。改字体再分发，须同协议开放并注明改动。只用不改，你的 app 代码协议不受影响。
